@@ -13,3 +13,6 @@
 4. Now, the _gameDNA installer_ main window is visible and you can install or update SDKs for installed plugins in the engine and/or a project. Relax and enjoy. That's all!
 
     ![](http://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki5.png)
+
+5. If you have any antivirus software installed on your computer, please add the following file to the whitelist: _[PLUGIN_FOLDER]/Extras/Core/gameDNAinstaller.exe_. The file is 100% safe but is not present in antivirus databases so it can be reported as a Trojan by some programs.
+
