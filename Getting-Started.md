@@ -25,7 +25,7 @@
 
     Install or update the following libraries:
 
-    * Android 7.1.1 (API 25) - SDK Platform
+    * Android 7.1.1 (API 25) SDK Platform
     * Android Support Repository
     * Android Support Library
     * Google Play Services
