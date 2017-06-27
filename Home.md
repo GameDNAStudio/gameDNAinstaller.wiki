@@ -17,3 +17,5 @@ Required Unreal Engine 4.16 or above!
 * No more downloading and creating packages on your own
 * Just one click and it will do everything for you
 * Out-of-the-box for Windows, macOS, and Linux
+* Works with Blueprint-only & source code projects
+* Works with Launcher & GitHub UE4 versions
