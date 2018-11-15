@@ -1,14 +1,14 @@
 1. Unpack the plugin archive to the _Plugins_ folder in your UE4 project folder (for project plugins) or _Engine/Plugins/Marketplace_ (for engine plugins) and start the editor.
 
-    ![](http://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki2.png)
+    ![](https://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki2.png)
 
 2. Enable _gameDNA installer_ in _Edit -> Plugins -> Misc -> gameDNA installer_.
 
-    ![](http://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki3.png)
+    ![](https://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki3.png)
 
 3. Go to _Edit -> gameDNA_ or click on the _gameDNA_ icon on the toolbar in the _Level Editor_.
 
-    ![](http://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki4.png)
+    ![](https://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki4.png)
 
 4. Android configuration:
 
@@ -33,7 +33,7 @@
 
 5. Now, the _gameDNA installer_ main window is visible and you can install or update SDKs for installed plugins in the engine and/or a project. Relax and enjoy. That's all!
 
-    ![](http://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki5.png)
+    ![](https://gamednastudio.com/plugins/images/gameDNAinstaller/Wiki5.png)
 
 6. If you experience TLS certificate error on macOS, please update mono to the newest version: [https://www.mono-project.com/docs/getting-started/install/mac/](https://www.mono-project.com/docs/getting-started/install/mac/)
 
